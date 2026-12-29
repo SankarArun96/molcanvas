@@ -13,3 +13,9 @@ jobs:
       - run: rustup toolchain install 1.97.1 --profile minimal && rustup default 1.97.1
       - run: ./scripts/build-windows.ps1
         shell: pwsh
+      - name: Upload Windows .exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: molcanvas-windows
+          path: target/release/*.exe
+          if-no-files-found: error
