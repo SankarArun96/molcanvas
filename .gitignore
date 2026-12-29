@@ -1,0 +1,5 @@
+.venv/
+dist/
+run-molcanvas.cmd
+native/pymol-core/src/
+target/

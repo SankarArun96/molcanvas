@@ -1,0 +1,51 @@
+$ cargo-1.97 test --workspace  (RUSTC=rustc-1.97)
+   Compiling app v0.1.0 (/mnt/user-data/outputs/molcanvas/crates/app)
+   Compiling pymol-sys v0.1.0 (/mnt/user-data/outputs/molcanvas/crates/pymol-sys)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.01s
+     Running unittests src/main.rs (/home/claude/target/debug/deps/molcanvas-abc24d7cb22ddd74)
+
+running 3 tests
+test coords::tests::applies_dpi_scale ... ok
+test coords::tests::flips_y_and_removes_panel_offset ... ok
+test coords::tests::modifier_bits ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/home/claude/target/debug/deps/pymol_sys-14737a5f0132f3cf)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/smoke.rs (/home/claude/target/debug/deps/smoke-89ec9ba8b0f964eb)
+
+running 1 test
+test start_run_command_stop ...  PyMOL(TM) Molecular Graphics System, Version 3.2.0a.
+ Copyright (c) Schrodinger, LLC.
+ All Rights Reserved.
+ 
+    Created by Warren L. DeLano, Ph.D. 
+ 
+    PyMOL is user-supported open-source software.  Although some versions
+    are freely available, PyMOL is not in the public domain.
+ 
+    If PyMOL is helpful in your work or study, then please volunteer 
+    support for our ongoing efforts to create open and affordable scientific
+    software by purchasing a PyMOL Maintenance and/or Support subscription.
+
+    More information can be found at "http://www.pymol.org".
+ 
+    Enter "help" for a list of commands.
+    Enter "help <command-name>" for information on a specific command.
+
+ Hit ESC anytime to toggle between text and graphics.
+
+PyMOL>fragment trp
+ Executive: object "trp" created.
+PyMOL>remove hydrogens
+ Remove: eliminated 10 atoms in model "trp".
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+[exit 0]

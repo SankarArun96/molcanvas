@@ -1,0 +1,3 @@
+{"ligand":{"hetid":"LIG","chain":"L","position":"1","smiles":"c1ccccc1","inchikey":""},
+"interactions":[{"id":"a","type":"pi_stack","lig_atom_indices":[0,1],"lig_xyz":[0.5,0.0,1.25],"prot_chain":"A","prot_resn":"PHE","prot_resi":"10A","prot_atom_indices":[3,4],"prot_xyz":[0.0,0.0,4.5],"distance":3.5,"angle":null,"is_ring_or_centroid":true,"source":"prolif"}],
+"layout":{"atoms":[["C",0.0,1.5]],"bonds":[[0,1,1.5]]}}

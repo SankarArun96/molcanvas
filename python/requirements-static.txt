@@ -1,0 +1,2 @@
+prolif-lite==2.1.4
+rdkit==2026.9.3

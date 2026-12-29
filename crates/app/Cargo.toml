@@ -1,0 +1,24 @@
+[package]
+name = "app"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "molcanvas"
+path = "src/main.rs"
+
+[dependencies]
+pymol-sys = { path = "../pymol-sys" }
+egui = { version = "=0.38.1", default-features = false }
+egui_glow = { version = "=0.38.1", default-features = false, features = ["winit", "x11"] }
+glow = "0.17"
+egui_dock = "=0.23.0"
+rfd = "0.18"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+resvg = "0.45"
+winit = "0.30"
+glutin = "0.32"
+glutin-winit = "0.5"
+raw-window-handle = "0.6"
